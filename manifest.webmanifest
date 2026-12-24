@@ -1,0 +1,14 @@
+{
+  "name": "Interactive Basic Immunology",
+  "short_name": "Immunology",
+  "description": "A free, animated immunology course in 14 chapters and 18 languages.",
+  "id": "./", "start_url": "./", "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6ead6", "theme_color": "#1F3864",
+  "lang": "en", "categories": ["education", "medical"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
